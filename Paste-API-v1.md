@@ -29,7 +29,7 @@ Get contents of a paste
 {
  "paste": "paste contents...", 
  "when": "2017-01-01T00:00:00Z", 
- "who": "simcop2387", 
+ "name": "simcop2387", 
  "desc": "I broke this", 
  "output": "hello world"
 }
