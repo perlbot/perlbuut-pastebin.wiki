@@ -8,9 +8,9 @@ Use standard form encoding
 
 * username - Username that's pasting this
 * channel - channel announcement identifier, optional
-* description - Subject of the paste
+* description - Subject/title of the paste
 * language - language of the paste, currently stored but unused.  qw/perl perl4 perl5.5 perl5.6 perl5.8 perl 5.10 perl 5.12 perl5.14 perl5.16 perl5.18 perl5.20 perl5.22 perl5.24 text/
-* expire - How many hours should this paste be alive for
+* expire - How many hours should this paste be alive for, optional
 * paste - Contents of the paste itself
 
 ## Returns
