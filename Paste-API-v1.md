@@ -4,7 +4,7 @@ All API calls live under a base url of /api/v1/
 Create a new paste
 
 ## Parameters
-Encoding is standard for encoding
+Use standard form encoding
 
 * username - Username that's pasting this
 * channel - channel announcement identifier, optional
