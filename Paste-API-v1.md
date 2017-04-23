@@ -31,7 +31,8 @@ Get contents of a paste
  "when": "2017-01-01T00:00:00Z", 
  "name": "simcop2387", 
  "desc": "I broke this", 
- "output": "hello world"
+ "output": "hello world",
+ "language": "perl4"
 }
 ```
 
