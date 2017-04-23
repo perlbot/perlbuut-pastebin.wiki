@@ -35,16 +35,3 @@ Get contents of a paste
  "language": "perl4"
 }
 ```
-
-# GET /channels
-Get information about supported announcement channels
-
-## Returns
-```javascript
-{"channels": [
-  {"id": "localhost:perlbot:#perl",
-   "name": "Freenode #perl",
-  },
-  ...
-]}
-```
