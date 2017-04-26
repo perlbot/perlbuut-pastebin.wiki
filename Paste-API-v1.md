@@ -35,3 +35,25 @@ Get contents of a paste
  "language": "perl4"
 }
 ```
+
+# GET /languages
+
+Gives a list of supported languages by the pastebin.  Each language is described by
+
+* name - The name to give to the pastebin
+* description - A proper name for the language, as some may be abbreviated or non-obvious.  Will contain spaces and special characters
+* mode - This is the mode that syntax highlighting will be put into on the editor/viewer for this language.
+
+## Returns
+```javascript
+{
+  languages => [
+   {
+         "mode" : "perl",
+         "description" : "Perl 5.5",
+         "name" : "perl5.5"
+   },
+   ...,
+  ]
+}
+```
