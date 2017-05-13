@@ -13,3 +13,6 @@ All commands are logged and monitored.
 add --dev before commands to make it only affect https://dev.perlbot.pl/ instead of https://perlbot.pl/
 
 * perlbot: pastebinadmin banword word - Ban a word in pastes from being announced to channels
+  
+* perlbot: pastebinadmin banuser pasteid|link - Ban the user that posted this pastebin link.  By IP
+* perlbot: pastebinadmin banasn pasteid|link - Ban the ISP of the user that posted this pastebin link.
